@@ -1,0 +1,27 @@
+# Secrets and local env
+.env
+*.pem
+SPEED_PASS
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data and checkpoints (too large for git)
+data/
+checkpoints/
+hf_cache/
+release/
+*.zip
+*.7z
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Full generated image set (see GitHub Releases)
+generated-images/sofa_*.png

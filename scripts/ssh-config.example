@@ -1,0 +1,9 @@
+# Copy to: C:\Users\<you>\.ssh\config
+# Replace ENCS_USERNAME with your GCS ENCS login.
+
+Host speed
+  HostName speed.encs.concordia.ca
+  User ENCS_USERNAME
+  IdentityFile ~/.ssh/speed_ed25519
+  ServerAliveInterval 60
+  ServerAliveCountMax 10
