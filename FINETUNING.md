@@ -109,10 +109,8 @@ All compute ran via **`sbatch` on compute nodes**. The login node (`speed-submit
 1. remote_pcb_prep.sh     (partition ps, CPU)  → data/pcb100k/, pcb_prep_done.flag
 2. remote_sdxl_vcheck.sh  (optional, ps)       → validate torch/kohya recipe
 3. remote_sdxl_train.sh   (partition pt, GPU)  → checkpoints/ft-sdxl-pcb-100k/, train_done.flag
-4. remote_sdxl_sofa_gen.sh (partition pt, GPU) → sofa-images/, sofa_gen_done.flag
+4. remote_sdxl_sofa_gen.sh (partition pt, GPU)  → sofa-images/, sofa_gen_done.flag
 ```
-
-Optional orchestration: `remote_sdxl_orchestrate_sbatch.sh` submits and waits between stages.
 
 ## Image generation (after fine-tuning)
 

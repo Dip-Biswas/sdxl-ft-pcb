@@ -46,15 +46,7 @@ Trial layout: trial *t* uses images `sofa_{t*100:04d}.png` … `sofa_{t*100+99:0
 
 See [`FINETUNING.md`](FINETUNING.md) for details, environment setup, and Speed login-node rules.
 
-## Local deploy helper (optional)
-
-From Windows with Concordia VPN and `SPEED_PASS` set:
-
-```powershell
-$env:SPEED_PASS = "<your-password>"
-python scripts/run_deploy_sdxl_ft.py   # SFTP upload only
-sbatch ...                              # run on Speed login node yourself
-```
+Monitor jobs yourself on the Speed login node with `squeue` and `sacct` only — do not run Python or polling scripts there.
 
 ## License
 
