@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate sofa images with the paper's detailed prompt using fine-tuned SDXL."""
+"""Generate images from a fine-tuned SDXL checkpoint."""
 from __future__ import annotations
 
 import argparse

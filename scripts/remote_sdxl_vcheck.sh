@@ -10,8 +10,7 @@
 #SBATCH --error=/speed-scratch/b_shuvod/sdxl-ft/logs/vcheck-%j.err
 #SBATCH --chdir=/speed-scratch/b_shuvod/sdxl-ft/scripts
 
-# Non-destructive validation of the exact training install recipe in a TEMP venv.
-# Catches torch/torchvision/xformers version breakage WITHOUT needing an A100.
+# Quick venv smoke test for the training install (no GPU training).
 set -uo pipefail
 P="/speed-scratch/b_shuvod/sdxl-ft"
 SCRIPTS="$P/scripts"

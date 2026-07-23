@@ -11,7 +11,7 @@
 #SBATCH --error=/speed-scratch/b_shuvod/sdxl-ft/logs/train-%j.err
 #SBATCH --chdir=/speed-scratch/b_shuvod/sdxl-ft/scripts
 
-# All-weights SDXL fine-tune: UNet + TE1 + TE2 (VAE frozen). Requires PCB prep done.
+# SDXL fine-tune on PCB (UNet + TE1 + TE2).
 set -euo pipefail
 P="/speed-scratch/b_shuvod/sdxl-ft"
 SCRIPTS="$P/scripts"

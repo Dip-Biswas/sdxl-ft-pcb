@@ -1,6 +1,3 @@
 A modern, stylish gray fabric sofa with soft fabric texture, clean lines, low armrests, three large seat cushions and three back cushions. Neatly arranged mustard yellow and navy throw pillows. Set in a bright, cozy living room with cream rug, light wood coffee table, large sunlit windows in back, and a leafy green plant beside the sofa.
 
-n_images=3000
-images_per_trial=100
-n_trials=30
-seed_base=42
+3000 images, 30 trials of 100, seed 42.

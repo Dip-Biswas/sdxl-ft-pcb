@@ -11,7 +11,7 @@
 #SBATCH --error=/speed-scratch/b_shuvod/sdxl-ft/logs/sofa_gen-%j.err
 #SBATCH --chdir=/speed-scratch/b_shuvod/sdxl-ft/scripts
 
-# Generate sofa images with paper prompt using fine-tuned SDXL. Then STOP.
+# Generate sofa images from fine-tuned checkpoint.
 set -euo pipefail
 P="/speed-scratch/b_shuvod/sdxl-ft"
 SCRIPTS="$P/scripts"
@@ -39,6 +39,5 @@ python generate_sofa.py \
   --seed 42
 
 touch "$P/logs/sofa_gen_done.flag"
-echo "=== SOFA GEN DONE — STOPPING PER PLAN $(date) ===" | tee "$P/logs/sofa_gen_done.flag"
+echo "sofa gen finished $(date)" | tee "$P/logs/sofa_gen_done.flag"
 ls "$P/sofa-images" | wc -l
-echo "No S2-CLIP / provenance will run unless you explicitly request it."

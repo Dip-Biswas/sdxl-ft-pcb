@@ -1,7 +1,5 @@
 #!/encs/bin/bash
-# Shared Speed scratch layout — all data, caches, and temp files live on
-# /speed-scratch. Never use speed-submit home, /tmp on login, or run compute
-# directly on the speed-submit login node.
+# Scratch paths for Speed jobs.
 SCRATCH_ROOT="/speed-scratch/${USER:?set USER}"
 P="${SCRATCH_ROOT}/sdxl-ft"
 

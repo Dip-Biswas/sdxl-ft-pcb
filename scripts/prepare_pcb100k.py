@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download 100k PCB samples (URL + cogvlm caption), resize to square, save jpg+txt."""
+"""Download PCB subset, resize to 1024, write caption sidecars."""
 from __future__ import annotations
 
 import argparse
